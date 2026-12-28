@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YIQ: a smarter way to cook</title>
+<meta name="description" content="YIQ is a free pellet smoker companion. Live pit and probe temperatures, cook plans with a food-ready time, and a coach you can talk to.">
+<meta name="theme-color" content="#0E1626">
+<link rel="icon" href="img/yiq-logo.svg" type="image/svg+xml">
+<style>
+:root{--bg:#0E1626;--bg2:#131C2E;--line:#25324A;--cream:#F8F4EA;--mute:#9AA6BC;--ember:#FF784B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--ember)}
+a:focus-visible{outline:2px solid var(--cream);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{padding:28px 0 0}
+header img{height:46px;width:auto;display:block}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:56px 0 88px}
+h1{font-size:clamp(2.3rem,5.2vw,3.9rem);line-height:1.05;margin:0 0 20px;letter-spacing:-.025em;font-weight:800}
+.lede{font-size:1.2rem;color:var(--mute);max-width:30em;margin:0 0 28px}
+.badge{display:inline-block;border:1px solid var(--ember);color:var(--ember);border-radius:999px;padding:8px 18px;font-weight:600;font-size:.98rem}
+.phone{background:#050A14;border-radius:38px;padding:11px;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.45);max-width:330px;margin:0 auto}
+.phone img{display:block;width:100%;height:auto;border-radius:28px}
+.tilt{transform:rotate(2.5deg)}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.7rem,3.4vw,2.3rem);line-height:1.15;margin:0 0 14px;letter-spacing:-.015em}
+.sub{color:var(--mute);max-width:36em;margin:0 0 40px}
+.feat{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
+.feat div{padding:22px 0;border-top:1px solid var(--line)}
+.feat h3{margin:0 0 6px;font-size:1.15rem}
+.feat p{margin:0;color:var(--mute)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:start}
+.shots figure{margin:0}
+.shots figcaption{margin-top:14px;text-align:center;color:var(--mute);font-size:.95rem}
+.sync{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:center}
+.sync img{width:100%;height:auto;display:block}
+.sync p{margin:0;color:var(--mute);max-width:34em}
+.sync p+p{margin-top:12px}
+footer{border-top:1px solid var(--line);padding:36px 0 56px;color:var(--mute);font-size:.95rem}
+footer p{margin:0 0 10px;max-width:46em}
+footer .links a{margin-right:22px}
+@media (max-width:820px){
+ .hero{grid-template-columns:1fr;gap:40px;padding:40px 0 64px}
+ .feat{grid-template-columns:1fr}
+ .shots{grid-template-columns:1fr;max-width:340px;margin:0 auto}
+ .sync{grid-template-columns:1fr;gap:20px}
+ .sync img{max-width:240px}
+ .tilt{transform:none}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:url(img/flame.svg) no-repeat 78% 55%/auto 125vh;opacity:.07}
+.wrap,footer{position:relative;z-index:1}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 16px}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--ember);color:#1a0d06;text-decoration:none;border-radius:14px;padding:11px 22px;font-weight:700;line-height:1.15;min-width:200px}
+.btn svg{width:26px;height:26px;flex:none;fill:currentColor}
+.btn small{display:block;font-weight:600;font-size:.72rem;opacity:.8}
+.btn span{font-size:1.1rem}
+.btn.off{cursor:default;opacity:.55}
+.btn:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
+.avail{color:var(--cream);font-weight:600;margin:0 0 16px}
+.note{color:var(--mute);font-size:.92rem;margin:0}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <header><img src="img/yiq-logo.svg" alt="YIQ"></header>
+
+ <div class="hero">
+  <div>
+   <h1>Your smoker. Your data. A smarter way to cook.</h1>
+   <p class="lede">YIQ is a free pellet smoker companion. It shows your pit and probe temperatures live, plans a cook backward from the time you want to eat, and gives you a coach you can talk to while your hands are full.</p>
+   <p class="avail">Currently available only for Yoder pellet smokers, with more smokers on the way.</p>
+   <div class="dl">
+    <span class="btn off" role="link" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.800.9-.8 0-2-.9-3.300-.9-1.700 0-3.300 1-4.200 2.500-1.800 3.100-.5 7.700 1.300 10.200.9 1.200 1.900 2.600 3.200 2.500 1.300-.1 1.800-.8 3.300-.8s2 .8 3.300.8c1.400 0 2.200-1.200 3.100-2.400 1-1.400 1.400-2.800 1.400-2.900-.1 0-2.800-1.100-2.800-4.100zM13.900 5.200c.7-.9 1.200-2 1-3.200-1 0-2.300.7-3 1.600-.7.800-1.200 2-1.100 3.100 1.200.1 2.400-.6 3.100-1.500z"/></svg><span><small>Download for</small>iPhone and iPad</span></span>
+    <span class="btn off" role="link" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.600v18.800c0 .5.600.8 1 .5l16-9.400c.4-.2.4-.8 0-1L5 2.100c-.4-.3-1 0-1 .5z"/></svg><span><small>Download for</small>Android</span></span>
+   </div>
+   <p class="note">Free. Coming soon to the App Store and Google Play.</p>
+  </div>
+  <div class="phone tilt"><img src="img/pit.svg" width="390" height="844" alt="YIQ Pit screen showing a pit temperature of 235 degrees, two probe temperatures with time to go, and a temperature chart"></div>
+ </div>
+</div>
+
+<section>
+ <div class="wrap">
+  <h2>Built for the long cook</h2>
+  <p class="sub">Everything you check on during a cook, in one place that works with your phone locked.</p>
+  <div class="feat">
+   <div><h3>Live pit and probe temperatures</h3><p>See where the pit is, where it should be, and how long each probe has to go.</p></div>
+   <div><h3>Cook plans with a food-ready time</h3><p>Pick the meat and the serve time. YIQ works out when to start and what to do at each stage.</p></div>
+   <div><h3>Pit Boss, your coach</h3><p>Ask a question or give a command by voice or text. Bring your own AI key; nothing runs through our servers.</p></div>
+   <div><h3>History of every cook</h3><p>Look back at the full temperature curve and notes from any cook to repeat what worked.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>A look inside</h2>
+  <p class="sub">Dark by default so it stays easy on the eyes at the pit at night.</p>
+  <div class="shots">
+   <figure><div class="phone"><img src="img/welcome.svg" width="390" height="844" loading="lazy" alt="YIQ welcome screen listing live temperatures, recipes with cook plans, the Pit Boss coach and cook history"></div><figcaption>A short welcome tour</figcaption></figure>
+   <figure><div class="phone"><img src="img/sheet.svg" width="390" height="844" loading="lazy" alt="YIQ smoker picker with model, cart and color options"></div><figcaption>Pick your smoker setup</figcaption></figure>
+   <figure><div class="phone"><img src="img/connect.svg" width="390" height="844" loading="lazy" alt="YIQ Sync setup screen explaining how to connect your smoker"></div><figcaption>Connect once with YIQ Sync</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="sync">
+   <img src="img/yiq-sync.svg" width="600" height="190" loading="lazy" alt="YIQ Sync">
+   <div>
+    <h2>Private by design</h2>
+    <p>YIQ has no servers of its own. Your cook history, recipes and settings stay on your phone. If you turn on backup, they go to a file in your own Google Drive that only YIQ can see.</p>
+    <p>No ads, no tracking and no account to create. <a href="privacy.html">Read the privacy policy</a>.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <p class="links"><a href="privacy.html">Privacy policy and terms</a><a href="mailto:ebcamfam@gmail.com">ebcamfam@gmail.com</a></p>
+  <p>YIQ and YIQ Sync are made by Brian Cameron, an independent developer in Utah. YIQ is not made by, affiliated with or endorsed by Yoder Smokers or FireBoard. Their names belong to their owners.</p>
+ </div>
+</footer>
+</body>
+</html>
